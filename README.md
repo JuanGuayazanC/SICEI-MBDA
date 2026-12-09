@@ -59,7 +59,7 @@ Escuela Colombiana de Ingeniería Julio Garavito
 
 ### Clonar el repositorio
 ```bash
-git clone https://github.com/JuanSebastianGuayazanClavijoECI/SICEI-MBDA.git
+git clone https://github.com/JuanGuayazanC/SICEI-MBDA.git
 ````
 
 ### Requisitos
@@ -94,71 +94,39 @@ git clone https://github.com/JuanSebastianGuayazanClavijoECI/SICEI-MBDA.git
 ## 🧪 Pruebas
 
 ```SQL
--- Ejecutar  y/o adicionar scripts dispuestos en las carpetas Pruebas
+-- Ejecutar los scripts de las carpetas pruebas/ de cada etapa en sql/
 ```
 
 ---
 
 ## 📁 Estructura del Proyecto
 
+Los scripts se ejecutan en el orden de las carpetas.
+
 ```
-📦 SICEI-MBDA          
-┣ 📂 Estructura y Restricciones Declarativas          
-┃ ┣ 📂 Persistencia
-┃ ┃ ┣ 📜 Tablas.sql            # Creación de tablas
-┃ ┃ ┣ 📜 Atributos.sql         # Definición de restricciones para un único atributos (TIpos)
-┃ ┃ ┣ 📜 Primarias.sql         # Definición de claves primarias
-┃ ┃ ┣ 📜 Unicas.sql            # Definición de claves únicas
-┃ ┃ ┣ 📜 Foraneas.sql          # Definición de claves foraneas
-┃ ┃ ┣ 📜 XTablas.sql           # Eliminación de tablas
-┃ ┃ ┣ 📜 Consultas.sql         # Consulta SQL
-┃ ┣ 📂 Pruebas
-┃ ┃ ┣ 📜 PoblarOK.sql          # Ingreso de datos correctos. (Sin automatización)
-┃ ┃ ┣ 📜 PoblarNoOK.sql        # Intento de ingreso de datos erroneos protegidos por los tipos de datos, definición de nulidades y claves primarias, únicas y foraneas.
-┗ ┗ ┣ 📜 XPoblar.sql           # Eliminación de datos
-┣ 📂 Restricciones y Automatización
-┃ ┣ 📂 Persistencia
-┃ ┃ ┣ 📜 Tuplas.sql            # Definición de las restricciones que implican más de un atributo
-┃ ┃ ┣ 📜 Acciones.sql          # Definición de las acciones de referencia
-┃ ┃ ┣ 📜 Disparadores.sql      # Definición de disparadores
-┃ ┗ ┣ 📜 XDisparadores.sql     # Eliminación de disparadores
-┃ ┣ 📂 Pruebas
-┃ ┃ ┣ 📜 TuplasOK.sql          # Ingreso de datos correctos con respecto a la restricciones de tuplas
-┃ ┃ ┣ 📜 TuplasNoOK.sql        # Intento de ingreso de datos incorrectos con respecto a las restricciones de tupla
-┃ ┃ ┣ 📜 AccionesOK.sql        # Casos que prueban las acciones de referencia
-┃ ┃ ┣ 📜 DisparadoresOK.sql    # Ingreso de datos usando la automatización definida en los disparadores
-┗ ┗ ┣ 📜 DisparadoresNoO.sql   # Intento de ingreso de datos erroneos protegidos por las restricciones de los disparadores
-┣ 📂 Índices y Vistas
-┃ ┣ 📂 Persistencia
-┃ ┃ ┣ 📜 Indices.sql          # Definición de índices
-┃ ┃ ┣ 📜 Vistas.sql           # Definición de vistas
-┃ ┃ ┣ 📜 XIndicesVistas.sql   # Eliminación de vistas e indices
-┃ ┣ 📂 Pruebas
-┗ ┗ ┣ 📜 IndicesVistasOK.sql  # Consultas que requieren los indices y las vistas definidos
-┣ 📂 Componentes
-┃ ┣ 📂 Persistencia
-┃ ┃ ┣ 📜 CRUDE.sql            # Especificación de los paquetes de componentes
-┃ ┃ ┣ 📜 CRUDI.sql            # Implementación de los paquetes 
-┃ ┃ ┣ 📜 XCRUD.sql            # Eliminación de los paquetes
-┃ ┣ 📂 Pruebas
-┃ ┃ ┣ 📜 CRUDOK.sql           # Ingreso de datos correctos usando los procedimientos de los paquetes
-┗ ┗ ┣ 📜 CRUDNoOK.sql         # Intento de ingreso de datos erroneos protegidos por los procedimientos
-┣ 📂 Seguridad
-┃ ┣ 📂 Persistencia.sql
-┃ ┃ ┣ 📜 ActoresE.sql         # Especificación de los paquetes de actores
-┃ ┃ ┣ 📜 ActoresI.sql         # Implementación de dichos paquetes
-┃ ┃ ┣ 📜 Seguridad.sql        # Definición de roles y permisos
-┃ ┗ ┣ 📜 XSeguridad.sql       # Eliminación de paquetes de actores, roles y permisos
-┃ ┣ 📂 Pruebas
-┗   ┣ 📜 SeguridadOK.sql      # Ingreso de datos correctos usando los procedimientos de los paquetes
-┣ 📂 Pruebas
-┃ ┣ 📂 Pruebas
-┗   ┣ 📜 Pruebas.sql          # Historias complementarias
-┣ 📜 SIECI.asta          
-┣ 📜 README.md
+SICEI-MBDA/
+├── docs/diseno/SICEI.asta                  ← modelo (Astah)
+└── sql/
+    ├── 01-estructura-y-restricciones/
+    │   ├── persistencia/   Tablas, Atributos, Primarias, Unicas, Foraneas, Consultas, XTablas, xmldata.txt
+    │   └── pruebas/        PoblarOK, PoblarNoOk, XPoblar
+    ├── 02-automatizacion/
+    │   ├── persistencia/   Tuplas, Acciones, Disparadores y sus scripts de borrado (X…)
+    │   └── pruebas/        TuplasOK, TuplasNoOK, AccionesOK, DisparadoresOK, DisparadoresNoOK
+    ├── 03-indices-y-vistas/
+    │   ├── persistencia/   Indices, Vistas, XIndicesVistas
+    │   └── pruebas/        IndicesVistasOK
+    ├── 04-componentes/
+    │   ├── persistencia/   CRUDE (especificación), CRUDI (implementación), XCRUD
+    │   └── pruebas/        CRUDOK, CRUDNoOK
+    ├── 05-seguridad/
+    │   ├── persistencia/   ActoresE, ActoresI, Seguridad, XSeguridad
+    │   └── pruebas/        SeguridadOK
+    └── 06-pruebas-de-aceptacion/
+        └── Pruebas.sql     ← historias complementarias
 ```
 
-👉 [Modelo Entidad-Relación](https://github.com/JuanSebastianGuayazanClavijoECI/SICEI-MBDA/blob/main/SIECI.asta)
+👉 [Modelo Entidad-Relación](./docs/diseno/SICEI.asta)
 
 ---
 
