@@ -10,8 +10,8 @@ Sistema de información desarrollado para la gestión académica de estudiantes,
 
 
 LAURA CATALINA HERRERA CORREA y MARIA IRMA DIAZ ROZO  
-- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC) → [juan.guayazan-c@mail.escuelaing.edu.co](mailto:juan.guayazan-c@mail.escuelaing.edu.co)  
-- ​​[MARIANELLA POLO PEÑA](https://github.com/Nella1414) → [marianella.polo-p@mail.escuelaing.edu.co](mailto:marianella.polo-p@mail.escuelaing.edu.co)  
+- [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)  
+- ​​[MARIANELLA POLO PEÑA](https://github.com/Nella1414)  
 
 Modelos y Bases de Datos (MBDA-2 y MBDA-201)  
 Decanatura Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
